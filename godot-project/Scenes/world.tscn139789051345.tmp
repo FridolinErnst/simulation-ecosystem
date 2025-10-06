@@ -1,0 +1,42 @@
+[gd_scene load_steps=10 format=3 uid="uid://bqh6a2p7l52h5"]
+
+[ext_resource type="PackedScene" uid="uid://bx45cxvpo78f6" path="res://Scenes/day_n_night.tscn" id="1_5ukr8"]
+[ext_resource type="Script" uid="uid://x35fulk3gni4" path="res://Scripts/plane.gd" id="1_fo5ed"]
+[ext_resource type="Script" uid="uid://ck3gqqjd4bfap" path="res://Scripts/spawner.gd" id="2_5ukr8"]
+[ext_resource type="PackedScene" uid="uid://y16sta3e7bkp" path="res://Scenes/rabbit.tscn" id="3_o06y3"]
+[ext_resource type="PackedScene" uid="uid://oyhccexfjhy3" path="res://Scenes/burrow.tscn" id="4_k7acu"]
+[ext_resource type="PackedScene" uid="uid://cntplfyiph7kb" path="res://Scenes/food.tscn" id="5_5v1tr"]
+[ext_resource type="Script" uid="uid://dcfh7sk0rf4nd" path="res://Scenes/population_logger.gd" id="7_o06y3"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fj7yv"]
+albedo_color = Color(0.168627, 0.670588, 0.184314, 1)
+
+[sub_resource type="Environment" id="Environment_fo5ed"]
+background_mode = 1
+background_color = Color(0.937255, 0.847059, 0.631373, 1)
+
+[node name="World" type="Node3D"]
+
+[node name="DayNNight" parent="." instance=ExtResource("1_5ukr8")]
+
+[node name="Plane" type="CSGBox3D" parent="."]
+material_override = SubResource("StandardMaterial3D_fj7yv")
+size = Vector3(20, 0.1, 20)
+script = ExtResource("1_fo5ed")
+
+[node name="Spawner" type="Node3D" parent="."]
+script = ExtResource("2_5ukr8")
+rabbit_scene = ExtResource("3_o06y3")
+burrow_scene = ExtResource("4_k7acu")
+food_scene = ExtResource("5_5v1tr")
+num_rabbits = 10
+num_food = 5
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.0396958, 0.999212, 0, -0.999212, 0.0396958, 0.0747337, 22.2189, 1.66628)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_fo5ed")
+
+[node name="PopulationLogger" type="Node" parent="."]
+script = ExtResource("7_o06y3")

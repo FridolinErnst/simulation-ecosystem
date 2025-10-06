@@ -1,0 +1,292 @@
+[
+	{
+		"avg_stats": {
+			"energy": 27.2,
+			"perception": 26.1,
+			"size": 24.6,
+			"speed": 22.1
+		},
+		"count": 10,
+		"cycle": 1
+	},
+	{
+		"avg_stats": {
+			"energy": 24.75,
+			"perception": 21.0,
+			"size": 25.0,
+			"speed": 29.25
+		},
+		"count": 4,
+		"cycle": 2
+	},
+	{
+		"avg_stats": {
+			"energy": 23.8,
+			"perception": 20.4,
+			"size": 27.8,
+			"speed": 28.0
+		},
+		"count": 5,
+		"cycle": 3
+	},
+	{
+		"avg_stats": {
+			"energy": 26.2,
+			"perception": 20.0,
+			"size": 27.0,
+			"speed": 26.8
+		},
+		"count": 5,
+		"cycle": 4
+	},
+	{
+		"avg_stats": {
+			"energy": 25.3333333333333,
+			"perception": 21.1666666666667,
+			"size": 25.6666666666667,
+			"speed": 27.8333333333333
+		},
+		"count": 6,
+		"cycle": 5
+	},
+	{
+		"avg_stats": {
+			"energy": 25.6,
+			"perception": 20.9,
+			"size": 24.6,
+			"speed": 28.9
+		},
+		"count": 10,
+		"cycle": 6
+	},
+	{
+		"avg_stats": {
+			"energy": 25.4666666666667,
+			"perception": 20.2666666666667,
+			"size": 25.0,
+			"speed": 29.2666666666667
+		},
+		"count": 15,
+		"cycle": 7
+	},
+	{
+		"avg_stats": {
+			"energy": 27.8571428571429,
+			"perception": 19.7142857142857,
+			"size": 23.6428571428571,
+			"speed": 28.7857142857143
+		},
+		"count": 14,
+		"cycle": 8
+	},
+	{
+		"avg_stats": {
+			"energy": 28.1304347826087,
+			"perception": 19.1304347826087,
+			"size": 23.4347826086957,
+			"speed": 29.304347826087
+		},
+		"count": 23,
+		"cycle": 9
+	},
+	{
+		"avg_stats": {
+			"energy": 27.8484848484848,
+			"perception": 19.3636363636364,
+			"size": 23.2424242424242,
+			"speed": 29.5454545454545
+		},
+		"count": 33,
+		"cycle": 10
+	},
+	{
+		"avg_stats": {
+			"energy": 28.3513513513514,
+			"perception": 19.2972972972973,
+			"size": 23.2702702702703,
+			"speed": 29.0810810810811
+		},
+		"count": 37,
+		"cycle": 11
+	},
+	{
+		"avg_stats": {
+			"energy": 29.625,
+			"perception": 18.2916666666667,
+			"size": 22.9583333333333,
+			"speed": 29.125
+		},
+		"count": 24,
+		"cycle": 12
+	},
+	{
+		"avg_stats": {
+			"energy": 29.6,
+			"perception": 17.9,
+			"size": 22.6,
+			"speed": 29.9
+		},
+		"count": 20,
+		"cycle": 13
+	},
+	{
+		"avg_stats": {
+			"energy": 29.6086956521739,
+			"perception": 16.8695652173913,
+			"size": 21.6521739130435,
+			"speed": 31.8695652173913
+		},
+		"count": 23,
+		"cycle": 14
+	},
+	{
+		"avg_stats": {
+			"energy": 31.3,
+			"perception": 16.6,
+			"size": 19.5,
+			"speed": 32.6
+		},
+		"count": 20,
+		"cycle": 15
+	},
+	{
+		"avg_stats": {
+			"energy": 31.9444444444444,
+			"perception": 17.3888888888889,
+			"size": 21.2222222222222,
+			"speed": 29.4444444444444
+		},
+		"count": 18,
+		"cycle": 16
+	},
+	{
+		"avg_stats": {
+			"energy": 32.1304347826087,
+			"perception": 16.9130434782609,
+			"size": 21.6521739130435,
+			"speed": 29.304347826087
+		},
+		"count": 23,
+		"cycle": 17
+	},
+	{
+		"avg_stats": {
+			"energy": 32.9166666666667,
+			"perception": 15.8333333333333,
+			"size": 22.0416666666667,
+			"speed": 29.2083333333333
+		},
+		"count": 24,
+		"cycle": 18
+	},
+	{
+		"avg_stats": {
+			"energy": 33.6875,
+			"perception": 14.3125,
+			"size": 24.25,
+			"speed": 27.75
+		},
+		"count": 16,
+		"cycle": 19
+	},
+	{
+		"avg_stats": {
+			"energy": 33.6,
+			"perception": 16.4,
+			"size": 20.6,
+			"speed": 29.4
+		},
+		"count": 5,
+		"cycle": 20
+	},
+	{
+		"avg_stats": {
+			"energy": 33.0909090909091,
+			"perception": 16.9090909090909,
+			"size": 20.7272727272727,
+			"speed": 29.2727272727273
+		},
+		"count": 11,
+		"cycle": 21
+	},
+	{
+		"avg_stats": {
+			"energy": 32.7272727272727,
+			"perception": 16.7272727272727,
+			"size": 20.5454545454545,
+			"speed": 30.0
+		},
+		"count": 11,
+		"cycle": 22
+	},
+	{
+		"avg_stats": {
+			"energy": 32.1428571428571,
+			"perception": 17.9285714285714,
+			"size": 22.1428571428571,
+			"speed": 27.7857142857143
+		},
+		"count": 14,
+		"cycle": 23
+	},
+	{
+		"avg_stats": {
+			"energy": 32.8095238095238,
+			"perception": 17.1904761904762,
+			"size": 22.3333333333333,
+			"speed": 27.6666666666667
+		},
+		"count": 21,
+		"cycle": 24
+	},
+	{
+		"avg_stats": {
+			"energy": 32.8571428571429,
+			"perception": 17.9642857142857,
+			"size": 21.5714285714286,
+			"speed": 27.6071428571429
+		},
+		"count": 28,
+		"cycle": 25
+	},
+	{
+		"avg_stats": {
+			"energy": 33.0512820512821,
+			"perception": 17.9230769230769,
+			"size": 21.025641025641,
+			"speed": 28.0
+		},
+		"count": 39,
+		"cycle": 26
+	},
+	{
+		"avg_stats": {
+			"energy": 33.0238095238095,
+			"perception": 19.0952380952381,
+			"size": 19.8095238095238,
+			"speed": 28.0714285714286
+		},
+		"count": 42,
+		"cycle": 27
+	},
+	{
+		"avg_stats": {
+			"energy": 32.5166666666667,
+			"perception": 18.8,
+			"size": 20.2666666666667,
+			"speed": 28.4166666666667
+		},
+		"count": 60,
+		"cycle": 28
+	},
+	{
+		"avg_stats": {
+			"energy": 32.5833333333333,
+			"perception": 18.5,
+			"size": 20.45,
+			"speed": 28.4666666666667
+		},
+		"count": 60,
+		"cycle": 29
+	}
+]

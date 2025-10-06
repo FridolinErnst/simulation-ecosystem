@@ -1,0 +1,21 @@
+[gd_scene load_steps=5 format=3 uid="uid://cntplfyiph7kb"]
+
+[ext_resource type="Script" uid="uid://bxwla8mp1c1mk" path="res://Scripts/food.gd" id="1_j4qko"]
+
+[sub_resource type="PrismMesh" id="PrismMesh_4x0hx"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4x0hx"]
+albedo_color = Color(0.960784, 0.552941, 0, 1)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_8txok"]
+
+[node name="Food" type="StaticBody3D" groups=["Food"]]
+script = ExtResource("1_j4qko")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(-0.61, 1.04033e-07, 0, -5.33279e-08, -1.19, 0, 0, 0, 0.18, 0, 0, 0)
+mesh = SubResource("PrismMesh_4x0hx")
+surface_material_override/0 = SubResource("StandardMaterial3D_4x0hx")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." groups=["Food"]]
+shape = SubResource("CapsuleShape3D_8txok")

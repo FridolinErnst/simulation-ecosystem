@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bx45cxvpo78f6"]
+
+[ext_resource type="Script" uid="uid://di2f1gjugw28a" path="res://Scenes/day_n_night.gd" id="1_keubt"]
+
+[node name="DayNNight" type="Node"]
+script = ExtResource("1_keubt")

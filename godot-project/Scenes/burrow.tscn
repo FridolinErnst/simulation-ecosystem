@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://oyhccexfjhy3"]
+
+[ext_resource type="Script" uid="uid://b4j2txl6hxmro" path="res://Scenes/burrow.gd" id="1_hbd4p"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_7avlt"]
+top_radius = 0.1
+bottom_radius = 0.1
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_7avlt"]
+
+[node name="Burrow" type="StaticBody3D" groups=["Burrow"]]
+script = ExtResource("1_hbd4p")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(9.5, 0, 0, 0, 0.1, 0, 0, 0, 5, 0, 0, 0)
+mesh = SubResource("CylinderMesh_7avlt")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." groups=["Burrow"]]
+transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_7avlt")
